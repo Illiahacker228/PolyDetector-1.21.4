@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "polygonys_detect",
+  "version": "${version}",
+  "name": "PolyDetector 1.21.4 Fabric",
+  "description": "Client-side player behaviour observation and configurable visual indicators.",
+  "authors": ["Polygonys"],
+  "environment": "client",
+  "mixins": ["polygonys_detect.mixins.json"],
+  "entrypoints": {
+    "client": [
+      "dev.polygonys.detect.PolygonysDetectClient"
+    ],
+    "modmenu": [
+      "dev.polygonys.detect.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": ">=13.0.0"
+  }
+}
